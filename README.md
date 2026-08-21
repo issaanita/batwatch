@@ -2,7 +2,7 @@
 
 ## 1. Overview
 
-_BATwatch_ is a research oriented project focused on battery management and telemetry
+_BATwatch_ is a research oriented project focused on battery management and telemetry on Linux
 
 The goal is to understand what battery information is exposed on different hardware, what information is missing or incomplete on _mute firmware_ and what information can be inferred in order to estimate battery health and cycle count
 
