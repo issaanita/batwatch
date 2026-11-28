@@ -1,35 +1,39 @@
 # BATwatch
 
-## 1. Overview
+Keeping watch over the BAT 🦇🔋 from the Watchtower's console<br>
+BATwatch is a research project on battery telemetry on Linux
 
-_BATwatch_ is a research oriented project focused on battery management and telemetry on Linux
+## 1. What is this project about?
 
-The goal is to understand what battery information is exposed on different hardware, what information is missing or incomplete on _mute firmware_ and what information can be inferred in order to estimate battery health and cycle count
+How is battery information exposed on different hardware? Rather, what is exposed at all?<br>
 
-> #### mute firmware:
+If little information is exposed, what can be inferred to estimate battery health and cycle count on mute firmware?<br>
+
+What even is "_mute firmware_"?<br>
+
+> #### <u>mute firmware:</u>
 >
 > A term used in this project to describe firmware that exposes limited battery telemetry or provides incomplete battery information
 
-## 2. Objective & Motivation:
+My goal to answer these questions through this project
 
-To reduce time and effort spent on digging up battery information and troubleshooting battery problems
+## 2. Outcomes
 
-To explore a solution that combines battery data collected from multiple sources into a single tool rather than requiring users to run several commands and perform calculations manually
+- Reduce time and effort spent on digging up battery information
 
-To understand why battery information is difficult to obtain on certain hardware and investigate alternatives such as health estimation when complete telemetry is not available
+- Understand why battery information is difficult to obtain on certain hardware and investigate alternatives
 
-## 3. Scope & Philosophy:
+- Consolidate every new skill learned in this project into developing a tool prototype that outputs needed battery data instead of running multiple commands and performing calculations manually
 
-BATwatch is intended primarily as a research and learning project, with the resulting software serving as a practical outcome of that work rather than the sole objective
+## 3. Scope Note
+
+BATwatch is intended as a research and learning project<br>
+The resulting software is an outcome of this project not its sole objective
+
+## 4. References & Documentation
 
 External work, algorithms, research, tools and other relevant material or code used throughout the research process will be credited according to their respective licenses
 
-## 4. References & Documentation:
+## License
 
-Documentation is considered an essential part of this project. BATwatch aims to maintain a clear record of both the research process and the resulting software. This includes:
-
-- A complete and detailed README explaining the scope and goals of this project
-- Versioned software with each tag accompanied by a release and changelog
-- A research log documenting the failed approaches, successful experiments, observations and findings
-- The reasoning behind important implementation decisions and design trade-offs
-- References to online resources, e-books, technical documentation, research papers and existing battery tools
+This project's license is available [here](LICENSE)
