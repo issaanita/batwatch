@@ -3,6 +3,11 @@
 # Battery Health
 # Reference: vfs.sh
 
+# !bug: note:
+# this code produces a bug because echo only prints text
+# echo doesn't handle calculation
+# HEALTH and WEAR now hold the formulas as plain text not in numbers
+
 # What's the battery's current full charge capacity?
 cat "/sys/class/power_supply/BAT0/charge_full"
 # Then store the result in a variable for later use:
@@ -23,6 +28,13 @@ HEALTH=$(echo "$FULL / $DESIGN * 100")
 
 WEAR=$(echo "(1 - $FULL / $DESIGN) * 100")
 
+# !bug: output:
+# Bash can't do decimal math by itself
+# so the output below shows the formula not percentage
+
 # Displaying the output
 echo "Battery health: ${HEALTH}%"
 echo "Wear level: ${WEAR}%"
+
+# !bug: solution:
+# introduction of dependencies and sending the formulas to bc in 2-dependencies/bc.sh
