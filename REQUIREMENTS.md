@@ -3,7 +3,8 @@
 ## For this project you will need
 
 - Linux
-- A laptop or another device that exposes a battery
+- A laptop or another device that exposes a battery<br>
+  See [Before you begin](README.md#battery-name)
 - bash
 - GNU coreutils
 - Basic bash knowledge
