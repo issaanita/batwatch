@@ -44,3 +44,16 @@ WEAR=$(awk "BEGIN { printf \"%.2f\", (1 - $FULL / $DESIGN) * 100 }")
 
 echo "Battery health: ${HEALTH}%"
 echo "Wear level: ${WEAR}%"
+
+## !docs: bc and awk comparision:
+
+# awk keeps full precision while it calculates and only rounds when printing
+# bc's scale=2 cuts every division to 2 decimals unless the formula is carefully reordered
+
+# awk is installed on almost every Linux system
+# bc is missing on some minimal installs
+
+# awk formats the result itself with printf
+# bc needs echo and a pipe
+
+# !docs: result: bc is dropped in favor of using awk in calculations
